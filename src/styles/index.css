@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-navy-950 text-slate-100 font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -15%, rgba(99, 102, 241, 0.16), transparent),
+      radial-gradient(ellipse 60% 40% at 95% 10%, rgba(59, 130, 246, 0.10), transparent);
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .surface-glass {
+    @apply bg-navy-900/80 backdrop-blur-md border border-navy-700/70;
+  }
+}

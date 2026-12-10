@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.vercel/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & Editor artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
